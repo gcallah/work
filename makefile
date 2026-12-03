@@ -1,3 +1,4 @@
+GIT_BRANCH = main
 include $(INI_HOME)/common.mk
 
 export ABS_DIR = ./abstracts
@@ -23,10 +24,6 @@ archive: $(ARCH_FILE)
 
 $(ARCH_FILE): parts
 	echo "Do we need this?"
-
-github:
-	-git commit -a
-	git push origin main
 
 parts: abstracts bios toc final_text permissions pdfs
 
