@@ -303,6 +303,7 @@ def page(title: str, body: str, root: str, kind: str, credit: str) -> str:
 {body}
 <footer>
 <p><a href="{root}index.html">Contents</a>
+<a href="https://gcallah.github.io/">Gene Callahan</a>
 <a href="{BUY}">Purchase the book</a></p>
 <p class="credit">{credit}</p>
 </footer>
