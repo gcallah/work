@@ -359,6 +359,8 @@ Aquinas, Luther, Locke, Smith, Hegel and Marx to Weber, Arendt, Pieper,
 Oakeshott and MacIntyre.</p>
 <blockquote class="epigraph">By the sweat of your brow you will eat your
 food until you return to the ground.<cite>Genesis 3:19</cite></blockquote>
+<p class="related">Related volumes: <a href="https://gcallah.github.io/JustifyingTheState/"><em>Justifying the State</em></a>
+and <a href="https://gcallah.github.io/QuestioningTheState/"><em>Questioning the State</em></a></p>
 <p class="cta"><a href="{BUY}">Purchase the book</a>
 <a href="#contents">Table of contents &darr;</a></p>
 </div>
