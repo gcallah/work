@@ -3,7 +3,7 @@
 Gene Callahan, New York University
 
 The genesis for this project was reading the material on work 
-from Karl Löwith’s *From Hegel to Nietzsche*
+from Karl Löwith’s *From [Hegel](https://gcallah.github.io/TheIdeaOfJustice/NineteenthCentury/hegel.html) to Nietzsche*
 and being struck by how divergent the
 views of work were even on one continent (and mostly from one country!)
 during the course of one century.  I gradually began

@@ -8,7 +8,7 @@ Weber explored the Protestant idea of the virtue of diligence and perseverance, 
 back to medieval Christian notions of contemplation. Of course, this idea was closely connected to ancient ideas of what
 was called the contemplative way of life, as opposed to the vita activa.  Medieval Christianity showed that the human
 being can achieve much more than simply work to provide for existential needs. According to the Christian teaching, as
-understood by Aquinas and others, on the basis of the Platonic-Aristotelian tradition, we can reach a higher realm of
+understood by [Aquinas](https://gcallah.github.io/TheIdeaOfJustice/MiddleAges/aquinas.html) and others, on the basis of the Platonic-Aristotelian tradition, we can reach a higher realm of
 our life if we are able to withdraw  for some time (*Arbeitspause*) from the world of work (*Arbeitswelt*), and allow our
 spirit and mind (Geist) to work (arbeit), instead of our hands and body.
 

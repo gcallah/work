@@ -2,7 +2,7 @@
 
 [Tamás Nyirkos](../bios/nyirkos.md)
 
-When discussing Thomas Aquinas' views on work, one must distinguish two meanings of the word. In
+When discussing [Thomas Aquinas](https://gcallah.github.io/TheIdeaOfJustice/MiddleAges/aquinas.html)' views on work, one must distinguish two meanings of the word. In
 a more general sense, "work as activity" (in contrast to idleness) is treated by Aquinas as a virtuous
 undertaking that realizes the potential of the human creature as the image and likeness of God. Even
 if human beings – who are composed of potentiality and actuality – can never become exactly like

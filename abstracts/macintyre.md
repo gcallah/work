@@ -1,4 +1,4 @@
-This chapter offers an overview of Alasdair MacIntyre’s account of work conceived as a practice. 
+This chapter offers an overview of [Alasdair MacIntyre](https://gcallah.github.io/TheIdeaOfJustice/TwentiethCentury/macintyre.html)’s account of work conceived as a practice. 
 A social practice, on MacIntyre’s view, is a cooperative human activity whereby agents pursue goods 
 that are internal to that form of activity and where their intellectual and moral capacities can 
 be cultivated. Since practices are always embedded in specific institutional structures, this 

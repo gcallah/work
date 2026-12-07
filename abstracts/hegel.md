@@ -2,7 +2,7 @@
 
 [William Lombardo](../bios/lombardo.md)
 
-Hegel’s thought on work is too often obscured by Marx’s influential critique.
+[Hegel](https://gcallah.github.io/TheIdeaOfJustice/NineteenthCentury/hegel.html)’s thought on work is too often obscured by [Marx](https://gcallah.github.io/TheIdeaOfJustice/NineteenthCentury/marx.html)’s influential critique.
 Work is central to Hegel’s accounts both of selfhood and of the intersubjective
 recognition enabled by market-based civil society and by political
 representation. This essay seeks to harmonize the discussions of work in the

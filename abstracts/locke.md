@@ -2,7 +2,7 @@
 
 Jason Ferrell
 
-John Locke’s discussion of labor in *Two Treatises of Government* has been one of
+[John Locke](https://gcallah.github.io/TheIdeaOfJustice/EarlyModern/locke.html)’s discussion of labor in *Two Treatises of Government* has been one of
 the most analyzed pieces of writing since it first appeared, to the point that
 it is regarded as the standard justification of property within the liberal
 tradition.  Regardless of whether one approves or disapproves of his view, the

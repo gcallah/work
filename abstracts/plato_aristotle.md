@@ -2,7 +2,7 @@
 
 James B. Murphy
 
-Plato and Aristotle both express contempt for manual labor and for all
+[Plato](https://gcallah.github.io/TheIdeaOfJustice/AncientGreece/plato-aristotle.html) and Aristotle both express contempt for manual labor and for all
 commercial activities: the first debases the body and the second debases the
 mind. Plato expressly forbids citizens from participating in gainful employment
 whereas Aristotle only discourages citizens from such activity. For Greek
